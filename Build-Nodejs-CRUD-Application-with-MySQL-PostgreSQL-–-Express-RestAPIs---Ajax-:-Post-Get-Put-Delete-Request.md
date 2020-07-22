@@ -1,5 +1,7 @@
 ![](https://loizenai.com/wp-content/uploads/2020/06/Build-Nodejs-CRUD-Application-with-MySQL-or-PostgreSQL-using-Express-Sequelize-Ajax-for-Post-Get-Put-Delete.png)
 
+Details Tutorial at links: [Build Nodejs CRUD Application with MySQL/PostgreSQL – Express RestAPIs + Ajax : Post/Get/Put/Delete Request](https://loizenai.com/build-nodejs-crud-application-with-mysql-postgresql-express-restapis-ajax-post-get-put-delete-request/#architecture-overview)
+
 In the tutorial, I will introduce how to create a Fullstack Nodejs RestAPIs CRUD Application to MySQL/PostgreSQL database using Express framework and Sequelize ORM for building Backend and using Bootstrap, JQuery Ajax for building frontend client
 
 ## Architecture Overview
@@ -13,7 +15,7 @@ In the tutorial, I will introduce how to create a Fullstack Nodejs RestAPIs CRUD
 
 ![Nodejs CRUD Application - Result](https://loizenai.com/wp-content/uploads/2020/06/Add-New-Customers.png)
 
-All Tutorials at links: [Build Nodejs CRUD Application with MySQL/PostgreSQL – Express RestAPIs + Ajax : Post/Get/Put/Delete Request](https://loizenai.com/build-nodejs-crud-application-with-mysql-postgresql-express-restapis-ajax-post-get-put-delete-request/#architecture-overview)
+Details Tutorial at links: [Build Nodejs CRUD Application with MySQL/PostgreSQL – Express RestAPIs + Ajax : Post/Get/Put/Delete Request](https://loizenai.com/build-nodejs-crud-application-with-mysql-postgresql-express-restapis-ajax-post-get-put-delete-request/#architecture-overview)
 
 Related posts:
 
