@@ -12,8 +12,7 @@ In the tutorial, I will introduce how to build a Nodejs/Express RestAPIs applica
 
 ## Architecture
 
-[Architecture – Upload Download CSV Files to MySQL PostgreSQL](https://loizenai.com/wp-content/uploads/2020/06/Architecture-Upload-Download-CSV-Files-to-MySQL-PostgreSQL.png)
-
+![Architecture – Upload Download CSV Files to MySQL PostgreSQL](https://loizenai.com/wp-content/uploads/2020/06/Architecture-Upload-Download-CSV-Files-to-MySQL-PostgreSQL.png)
 We build Nodejs RestAPIs on the top of Express framework and use the Multer library to handle upload multiple CSV files. For handling the business processing of our application, We implement a Controller.js that uses fast-csv and json2csv libraries to write/read data objects to CSV files. And for doing CRUD operations with MySQL and PostgreSQL database, we use Sequelizez ORM to finalize the jobs.
 
 ## Goal
