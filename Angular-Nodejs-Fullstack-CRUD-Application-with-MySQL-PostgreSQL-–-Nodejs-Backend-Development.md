@@ -1,4 +1,4 @@
-[Angular Nodejs Fullstack CRUD Application](https://loizenai.com/angular-nodejs-fullstack-crud-application-with-mysql-postgresql-angular-10-9-8-httpclient-client-nodejs-express-sequelize-orm/)
+Link Tutorial: [Angular Nodejs Fullstack CRUD Application](https://loizenai.com/angular-nodejs-fullstack-crud-application-with-mysql-postgresql-angular-10-9-8-httpclient-client-nodejs-express-sequelize-orm/)
 
 ![Angular Nodejs CRUD Application](https://loizenai.com/wp-content/uploads/2020/07/Angular-10-9-8-Nodejs-CRUD-Application-using-Angular-Client-Nodejs-Express-Sequelize-ORM.png)
 
