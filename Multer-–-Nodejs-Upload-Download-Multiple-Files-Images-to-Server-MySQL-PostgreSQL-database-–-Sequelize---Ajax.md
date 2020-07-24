@@ -1,8 +1,6 @@
-**Tutorial Link** 
-[Multer – Nodejs Upload/Download Multiple Files/Images to Server MySQL/PostgreSQL database – Sequelize + Ajax](https://loizenai.com/nodejs-upload-download-multiple-files-images-to-server-mysql-postgresql-database-using-multer-sequelize-ajax/)
+**Tutorial Link** [Multer – Nodejs Upload/Download Multiple Files/Images to Server MySQL/PostgreSQL database – Sequelize + Ajax](https://loizenai.com/nodejs-upload-download-multiple-files-images-to-server-mysql-postgresql-database-using-multer-sequelize-ajax/)
 
-[Multer – Nodejs Upload/Download Multiple Files/Images to Server MySQL/PostgreSQL database – Sequelize + Ajax](https://loizenai.com/wp-content/uploads/2020/06/Nodejs-Upload-Download-File-Image-with-Mutler-Sequelize-Express.png)
-
+![Multer – Nodejs Upload/Download Multiple Files/Images to Server MySQL/PostgreSQL database – Sequelize + Ajax](https://loizenai.com/wp-content/uploads/2020/06/Nodejs-Upload-Download-File-Image-with-Mutler-Sequelize-Express.png)
 ## Overview
 
 ![Overall Architecture](https://loizenai.com/wp-content/uploads/2020/06/upload-download-file-image-to-mysql-postgresql-database-using-multer-sequelize.png)
