@@ -5,7 +5,7 @@
 
 ## Overview Architecture – Nodejs RestAPIs – Express + Sequelize + MySQL Tutorial
 
-[Nodejs Mysql Restapi Architecture Overall](https://loizenai.com/wp-content/uploads/2020/07/Nodejs-Mysql-Restapi-Architecture-Overall.png)
+![Nodejs Mysql Restapi Architecture Overall](https://loizenai.com/wp-content/uploads/2020/07/Nodejs-Mysql-Restapi-Architecture-Overall.png)
 
 ## Goal
 
