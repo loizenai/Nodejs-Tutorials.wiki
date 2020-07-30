@@ -14,7 +14,7 @@
 
 ![Project Structure](https://loizenai.com/wp-content/uploads/2020/07/Nodejs-Project-Structure.png)
 
-### Tutorial Link [Nodejs MySQL Pagination Filtering Sorting Tutorial – Stack: Express RestAPIs + Sequelize ORM + MySQL database Examples]
+### Tutorial Link [Nodejs MySQL Pagination Filtering Sorting Tutorial – Stack: Express RestAPIs + Sequelize ORM + MySQL database Examples](https://loizenai.com/nodejs-mysql-pagination-filtering-sorting-tutorial-stack-express-restapis-sequelize-orm-mysql-database-examples/)
 ### Related posts:
 1. [Nodejs JWT Authentication Example – Express RestAPIs + JSON Web Token + BCryptjs + Sequelize + MySQL/PostgreSQL](https://loizenai.com/nodejs-jwt-authentication-example-with-mysql-postgresql-database/)
 2. [Angular Nodejs Fullstack CRUD Application with MySQL/PostgreSQL – Angular 10-9-8 HttpClient + Nodejs Express, Sequelize ORM](https://loizenai.com/angular-nodejs-fullstack-crud-application-with-mysql-postgresql-angular-10-9-8-httpclient-client-nodejs-express-sequelize-orm/)
