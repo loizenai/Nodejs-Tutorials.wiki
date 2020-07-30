@@ -6,3 +6,4 @@ Article List:
 4. [Nodejs RestAPIs Upload Download Multiple Excel Files to MySQL/PostgreSQL – Multer, Sequelize ORM, Exceljs, Read-excel-file](https://loizenai.com/nodejs-restapis-upload-download-multiple-excel-files-to-mysql-postgresql/)
 5. [Multer – Nodejs Upload/Download Multiple Files/Images to Server MySQL/PostgreSQL database – Sequelize + Ajax](https://loizenai.com/nodejs-upload-download-multiple-files-images-to-server-mysql-postgresql-database-using-multer-sequelize-ajax/)
 6. [Tutorial Nodejs Express RestAPIs MySQL with Sequelize Queries Examples ](https://loizenai.com/tutorial-nodejs-express-restapis-mysql-sequelize-queries-examples/)
+7. [Nodejs MySQL Pagination Filtering Sorting Tutorial – Stack: Express RestAPIs + Sequelize ORM + MySQL database Examples](https://loizenai.com/nodejs-mysql-pagination-filtering-sorting-tutorial-stack-express-restapis-sequelize-orm-mysql-database-examples/)
