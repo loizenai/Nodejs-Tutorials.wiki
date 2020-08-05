@@ -8,3 +8,4 @@ Article List:
 6. [Tutorial Nodejs Express RestAPIs MySQL with Sequelize Queries Examples ](https://loizenai.com/tutorial-nodejs-express-restapis-mysql-sequelize-queries-examples/)
 7. [Nodejs MySQL Pagination Filtering Sorting Tutorial – Stack: Express RestAPIs + Sequelize ORM + MySQL database Examples](https://loizenai.com/nodejs-mysql-pagination-filtering-sorting-tutorial-stack-express-restapis-sequelize-orm-mysql-database-examples/)
 8. [Angular 10 Nodejs Pagination RestAPIs + Filtering Sorting Example – Fullstack: Angular + Nodejs RestAPIs+ MySQL Tutorial](https://loizenai.com/angular-10-nodejs-mysql-pagination-filtering-sorting-restapis-example/#testcase-3-angular-pagination-filtering-and-sorting)
+9. [Ajax Pagination Node.js MySQL RestAPIs Example – Client Side Pagination in Node.js Tutorial](https://loizenai.com/ajax-client-side-pagination-in-nodejs-mysql-restapis-example/)
