@@ -8,4 +8,14 @@
 
 ## Video Guide – Nodejs JWT Express Security Authentication
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DoV8xfA8WBo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://youtu.be/DoV8xfA8WBo
+
+## Goal
+
+![Testcase 1](https://loizenai.com/wp-content/uploads/2020/06/Jack-can-access-PM-page.png)
+
+![JWT Token based authentication](https://loizenai.com/wp-content/uploads/2020/06/Thomas-sign-in-successfully.png)
+
+## Sourcecode
+
+https://github.com/loizenai/Nodejs-Tutorials/tree/master/Token%20Based%20Authentication%20in%20Nodejs%20using%20JWT(Json%20Web%20Token)%20Example
