@@ -9,3 +9,4 @@ Article List:
 7. [Nodejs MySQL Pagination Filtering Sorting Tutorial – Stack: Express RestAPIs + Sequelize ORM + MySQL database Examples](https://loizenai.com/nodejs-mysql-pagination-filtering-sorting-tutorial-stack-express-restapis-sequelize-orm-mysql-database-examples/)
 8. [Angular 10 Nodejs Pagination RestAPIs + Filtering Sorting Example – Fullstack: Angular + Nodejs RestAPIs+ MySQL Tutorial](https://loizenai.com/angular-10-nodejs-mysql-pagination-filtering-sorting-restapis-example/#testcase-3-angular-pagination-filtering-and-sorting)
 9. [Ajax Pagination Node.js MySQL RestAPIs Example – Client Side Pagination in Node.js Tutorial](https://loizenai.com/ajax-client-side-pagination-in-nodejs-mysql-restapis-example/)
+10. [Token Based Authentication in Node.js using JWT (JSON Web Tokens) + MySQL Example](https://loizenai.com/nodejs-token-based-authentication-jwt-json-web-tokens-authentication-mysql-example/#further-reading-related-with-nodejs-jwt-authentication)
